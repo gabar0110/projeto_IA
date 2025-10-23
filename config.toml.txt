@@ -1,0 +1,6 @@
+[theme]
+primaryColor="#3465A4" # Azul Principal da logo para botões, etc.
+backgroundColor="#F0F2F6" # Um cinza claro agradável (Streamlit default é um bom tom)
+secondaryBackgroundColor="#E0E3EB" # Um tom ligeiramente mais escuro para sidebar ou containers
+textColor="#204A87" # Azul Escuro da logo para o texto principal
+font="sans serif"

@@ -1,0 +1,7 @@
+streamlit
+pandas
+pdfplumber
+python-docx
+spacy==3.7.2
+scikit-learn
+numpy
